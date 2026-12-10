@@ -1,11 +1,20 @@
-- 👋 Hi, I’m @Sayed-Mersal
-- 👀 I’m interested in ... Back end devoloper using python/Django framework
-- 🌱 I’m currently learning ... Design Patterns
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- Email: sayedmersal63@gmail.com
-- Mobile: 01009397009
-<!---
-Sayed-Mersal/Sayed-Mersal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Hi, I'm Sayed Mersal 👋
+Junior Data Engineer | Python, SQL, Excel, Power BI
+📍 Giza, Egypt
+
+I turn messy data into clean, reliable reports — data cleaning, validation, and transformation with Python, Pandas, SQL, and Power Query.
+
+🌱 Currently learning
+DataCamp: Data Engineer in Python
+Data Engineering Zoomcamp
+CS50 Python
+🛠️ Tools
+Python · Pandas · SQL / PostgreSQL · Excel · Power Query · Power BI · Git · Django
+
+📌 Featured projects
+sales-data-cleaner — Python + Pandas: 14 messy rows → 9 clean rows
+sales-performance-analysis-excel — Excel sales analysis with KPIs
+📫 Reach me
+Email: sayedmersal63@gmail.com
+LinkedIn: linkedin.com/in/sayedmersal
+GitHub: github.com/Sayed-Mersal
