@@ -14,8 +14,6 @@ Python · Pandas · SQL / PostgreSQL · Excel · Power Query · Power BI · Git 
 ## 🌱 Currently learning
 
 - DataCamp: Data Engineer in Python
-- Data Engineering Zoomcamp
-- CS50 Python
 
 ## 📌 Featured projects
 
