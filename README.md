@@ -1,7 +1,7 @@
 # Hi, I'm Sayed Mersal 
 
 **Junior Data Engineer** | Python · SQL · Excel · Power BI
- Giza, Egypt
+   Giza, Egypt
 
 I turn messy data into clean, reliable reports: data cleaning, validation, and transformation with Python, Pandas, SQL, and Power Query.
 
